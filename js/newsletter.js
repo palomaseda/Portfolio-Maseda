@@ -201,6 +201,15 @@ function renderArchive() {
     image.alt = displayLabel(edition, lang);
     image.loading = 'lazy';
     image.decoding = 'async';
+    /* Una portada más ancha que la tarjeta (primera página recortada al
+       contenido) se muestra entera en vez de cortarle los costados. */
+    const markWide = () => {
+      if (image.naturalHeight && image.naturalWidth / image.naturalHeight > 0.76) {
+        thumb.classList.add('is-wide');
+      }
+    };
+    image.addEventListener('load', markWide);
+    if (image.complete) markWide();
     thumb.appendChild(image);
 
     const body = document.createElement('div');
