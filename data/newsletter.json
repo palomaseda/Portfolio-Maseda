@@ -1,6 +1,21 @@
 {
   "editions": [
     {
+      "slug": "2026-12-06-cuerpo-ajeno",
+      "file": "newsletter/rendered/2026-12-06__Cuerpo ajeno.864cee558e.p01.jpg",
+      "pages": [
+        "newsletter/rendered/2026-12-06__Cuerpo ajeno.864cee558e.p01.jpg",
+        "newsletter/rendered/2026-12-06__Cuerpo ajeno.864cee558e.p02.jpg",
+        "newsletter/rendered/2026-12-06__Cuerpo ajeno.864cee558e.p03.jpg",
+        "newsletter/rendered/2026-12-06__Cuerpo ajeno.864cee558e.p04.jpg",
+        "newsletter/rendered/2026-12-06__Cuerpo ajeno.864cee558e.p05.jpg",
+        "newsletter/rendered/2026-12-06__Cuerpo ajeno.864cee558e.p06.jpg",
+        "newsletter/rendered/2026-12-06__Cuerpo ajeno.864cee558e.p07.jpg"
+      ],
+      "title": "Cuerpo ajeno",
+      "date": "2026-12-06"
+    },
+    {
       "slug": "2026-11-06-antropomorfosis",
       "file": "newsletter/rendered/2026-11-06__Antropomorfosis.4490ccb9ca.p01.jpg",
       "pages": [
