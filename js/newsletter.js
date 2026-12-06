@@ -21,7 +21,7 @@ const translations = {
     },
     news: {
       label: '05 — NEWSLETTER',
-      title: 'Ediciones<br><em>anteriores</em>',
+      title: '<em>Newsletters</em>',
       intro: 'Cada entrega recopila procesos, pruebas y hallazgos del taller. Acá quedan todas, para leerlas cuando quieras.',
       empty: 'Todavía no hay ediciones publicadas. Muy pronto, la primera.',
       back: '← Todas las ediciones',
@@ -52,7 +52,7 @@ const translations = {
     },
     news: {
       label: '05 — NEWSLETTER',
-      title: 'Past<br><em>editions</em>',
+      title: '<em>Newsletters</em>',
       intro: 'Each issue gathers processes, tests and findings from the studio. They all live here, to read whenever you like.',
       empty: 'No editions published yet. The first one is coming soon.',
       back: '← All editions',
