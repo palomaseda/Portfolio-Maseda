@@ -60,6 +60,15 @@ Upload files*; la web de GitHub no acepta archivos de más de 25 MB, por git sí
 Ahí el nombre tiene que seguir el formato `AAAA-MM-DD__Titulo.pdf`; si no, se
 ignora. Las ediciones subidas así no las toca la sincronización con Drive.
 
+## Portada de cada edición (opcional)
+
+La tarjeta del archivo es cuadrada. Si una edición tiene una imagen cuadrada en
+`newsletter/covers/` con el nombre de su *slug* (la fecha y el título en
+minúsculas y con guiones, por ejemplo `2026-12-06-cuerpo-ajeno.jpg`), se usa
+como portada. Si no hay, se muestra la primera página de la edición. El slug
+queda en `data/newsletter.json`; si se renombra el archivo de la edición, hay
+que renombrar también la portada.
+
 ## Recomendación de formato
 
 Diseñá en Canva en **formato vertical** (A4 o 1080 px de ancho y el alto que

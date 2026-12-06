@@ -197,14 +197,14 @@ function renderArchive() {
     thumb.className = 'news-card-thumb';
 
     const image = document.createElement('img');
-    image.src = encodeURI(edition.file);
+    image.src = encodeURI(edition.cover || edition.file);
     image.alt = displayLabel(edition, lang);
     image.loading = 'lazy';
     image.decoding = 'async';
     /* Una portada más ancha que la tarjeta (primera página recortada al
        contenido) se muestra entera en vez de cortarle los costados. */
     const markWide = () => {
-      if (image.naturalHeight && image.naturalWidth / image.naturalHeight > 0.76) {
+      if (!edition.cover && image.naturalHeight && image.naturalWidth / image.naturalHeight > 0.76) {
         thumb.classList.add('is-wide');
       }
     };

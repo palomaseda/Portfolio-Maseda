@@ -172,13 +172,19 @@ def build_editions() -> list[dict]:
         else:
             pages = [f"newsletter/{path.name}"]
 
-        editions.append({
+        edition = {
             "slug": slug,
             "file": pages[0],
             "pages": pages,
             "title": title,
             "date": date,
-        })
+        }
+        # Portada cuadrada opcional para la tarjeta del archivo:
+        # newsletter/covers/<slug>.jpg (si no hay, se usa la primera página).
+        cover = NEWSLETTER_DIR / "covers" / f"{slug}.jpg"
+        if cover.is_file():
+            edition["cover"] = f"newsletter/covers/{cover.name}"
+        editions.append(edition)
 
     prune_renders(used_renders)
 

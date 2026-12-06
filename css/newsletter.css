@@ -75,7 +75,7 @@
 
 .news-card-thumb {
   position: relative;
-  aspect-ratio: 3 / 4;
+  aspect-ratio: 1 / 1;
   overflow: hidden;
   background: var(--c-surface-2);
 }

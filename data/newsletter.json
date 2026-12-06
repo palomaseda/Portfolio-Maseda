@@ -13,7 +13,8 @@
         "newsletter/rendered/2026-12-06__Cuerpo ajeno.864cee558e.p07.jpg"
       ],
       "title": "Cuerpo ajeno",
-      "date": "2026-12-06"
+      "date": "2026-12-06",
+      "cover": "newsletter/covers/2026-12-06-cuerpo-ajeno.jpg"
     },
     {
       "slug": "2026-11-06-antropomorfosis",
@@ -26,7 +27,8 @@
         "newsletter/rendered/2026-11-06__Antropomorfosis.4490ccb9ca.p05.jpg"
       ],
       "title": "Antropomorfosis",
-      "date": "2026-11-06"
+      "date": "2026-11-06",
+      "cover": "newsletter/covers/2026-11-06-antropomorfosis.jpg"
     },
     {
       "slug": "2026-10-06-muestras",
@@ -39,7 +41,8 @@
         "newsletter/rendered/2026-10-06__Muestras.f0064fce16.p05.jpg"
       ],
       "title": "Muestras",
-      "date": "2026-10-06"
+      "date": "2026-10-06",
+      "cover": "newsletter/covers/2026-10-06-muestras.jpg"
     },
     {
       "slug": "2026-09-06-carozo-de-palta",
@@ -51,7 +54,8 @@
         "newsletter/rendered/2026-09-06__Carozo de palta.3e547cb991.p04.jpg"
       ],
       "title": "Carozo de palta",
-      "date": "2026-09-06"
+      "date": "2026-09-06",
+      "cover": "newsletter/covers/2026-09-06-carozo-de-palta.jpg"
     },
     {
       "slug": "2026-08-06-axolotl",
@@ -68,7 +72,8 @@
         "newsletter/rendered/2026-08-06__Axolotl.9123997863.p09.jpg"
       ],
       "title": "Axolotl",
-      "date": "2026-08-06"
+      "date": "2026-08-06",
+      "cover": "newsletter/covers/2026-08-06-axolotl.jpg"
     }
   ]
 }
